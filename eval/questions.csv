@@ -1,0 +1,50 @@
+id,type,question,gold_pages,gold_notes
+1,troubleshooting,What should I check when the robot shows a protective stop?,124,collision check; reduce load or accelerations
+2,procedure,How do I move the robot arm without drive power?,28,forced back-driving; friction clutch
+3,unanswerable,What is the capital of France?,,
+6,procedure,How often should the robot be inspected?,15,inspection plan table
+7,unanswerable,How much does a replacement joint cost?,,
+8,troubleshooting,How often should the robot safety functions be tested?,20,monthly
+9,troubleshooting,Can the program automatically acknowledge and reset robot stops?,124,no; it masks faults and voids the warranty
+10,spec_lookup,Which support site article goes with the robot stop flowchart?,123,article 18939
+11,spec_lookup,What do I need to do with the ESD-sensitive part before handling it?,10,Keep the ESD-sensitive part in its original ESD bag until ready to be installed.
+12,troubleshooting,What does a 'V' in the inspection table represent?,15,Visual inspection
+13,spec_lookup,What should be done if the blue lids on all the joints are cracked or damaged?,16,"Replace or tighten screws, if necessary. Replace the blue lids if they cracked or damaged."
+14,procedure,How do you set Active Payload when there are no tools attached to the robot arm?,21,Set Active Payload to zero.
+15,troubleshooting,What is the procedure to move the robot arm in Freedrive on a 3PE TP?,21,"Rapidly light-press, release, light-press again, and keep holding the 3PE button in this position."
+16,troubleshooting,What does the robot do if joints move incorrectly?,51,Press Failed
+17,troubleshooting,What command should I use to restore the robot type to all joints after ensuring the correct configuration is set?,52,Use the command 'echo 
+18,troubleshooting,What is the minimum version of PolyScope that requires updates to be done incrementally?,85,5.4.3
+19,spec_lookup,What do I need to do before replacing ESD-sensitive parts?,9,[draft] Turn off the power and have an ESD wristband and a spare ESD bag ready.
+20,procedure,How do I enable the robot arm to move in Backdrive mode?,22,[draft] Press On to enable power and then press and hold Freedrive.
+21,troubleshooting,What sizes of screws are used for mounting lids with joint sizes 1e and 2e?,42,"[draft] Screw for mounting lid Joint size 1e, M3x6 and Screw for mounting lid Joint size 2e, M3x8"
+22,spec_lookup,What is the recommended torque for tightening the clamps in the second step?,46,[draft] 5.0 Nm
+23,procedure,What are the first steps to take before removing the Control Box?,62,[draft] Power off the Control Box
+24,spec_lookup,What is the first step in the Complete Rebooting Sequence mentioned in the manual?,66,[draft] A complete shutdown
+25,spec_lookup,What should be done before using the robot for the first time or after modifications are made?,25,[draft] Pre-Use Assessment tests must be conducted.
+26,procedure,What steps are involved in replacing the Teach Pendant?,76,"[draft] The steps involve placing the Teach Pendant plug and cable, connecting the Teach Pendant plug, mounting the ferrite core, and connecting the main power cable to power on the Control Box."
+27,spec_lookup,What do I need to do to connect the 3PE Teach Pendant to the control box?,78,[draft] Push the 3PE Teach Pendant plug into the Teach Pendant port and use two new cable ties to mount the cables.
+28,spec_lookup,What is the torque value for the base joint (J0) in regular torque setting?,32,[draft] 3.0 Nm
+29,spec_lookup,What safety measures should be taken when performing service on the OEM DC Control Box?,67,[draft] Wear safety glasses and fireproof protective gloves.
+30,troubleshooting,What is the first step in dismantling the robot?,68,[draft] Follow step 1 and 2 as described in Dismantling the Control Box
+31,spec_lookup,What is the first step to disassemble a clamp connection joint?,43,"[draft] Remove the screws in the blue lid, then remove the blue lid."
+32,spec_lookup,What are the two requirements needed to perform a Dual Robot Calibration?,58,[draft] 2 robots (same size and same generation) and Dual Robot Calibration Tooling Complete (Part no: 185500)
+33,troubleshooting,What does the controller create a zip-compressed file containing?,92,"[draft] all previous flight reports, entire robot log, individual log files for all software components, operating system log files, memory consumption, and available disk space, configuration files, calibration file, robot arm statistics, software metrics"
+34,procedure,What files/folders need to be copied from SD card to control box for backup purposes?,96,"[draft] programs/, root/ur-serial, root/log_history.txt, root/log_history.bak (if existing), root/histogram.properties, root/flightreports (if existing), root/.urcontrol/calibration.conf, root/.urcontrol/calibration.log, root/.urcontrol/robot_calibration_summary.txt"
+35,spec_lookup,What do I need to do if my software version is below 5.5?,86,"[draft] Incrementally update until you reach 5.5, then download the most up-to-date software and go straight to the last update."
+36,procedure,What is the minimum memory capacity required for a USB stick for this backup process?,91,[draft] 2GB
+37,spec_lookup,What software is required to read a Linux partition on a Windows system?,95,[draft] Linux File Systems for Windows by Paragon
+38,troubleshooting,What happens after the firmware for the Control Box and Tech Pendant is updated?,88,"[draft] The robot goes to the Initialize screen and if available joint firmware is going to update, the user should press ON."
+39,spec_lookup,What happens if my USB flash drive was previously formatted as a Windows partition?,99,"[draft] It is fully erased and the partition type is changed to ext3 and ext4, making it unreadable in Windows."
+40,procedure,What is the name of the flashing tool used in this procedure?,97,[draft] balenaEtcher
+41,troubleshooting,What color indicates that the Safety Control Board is powered on?,119,[draft] Green
+42,procedure,How do I open the Flight Record graphs?,110,[draft] By double-clicking on the Flight Record entry.
+43,spec_lookup,What does the Log Analysis tab show me?,114,[draft] A summary of important error codes found in the loaded file.
+44,procedure,What are the steps to open log files with the Support Log Reader (SLR)?,118,[draft] Open log files with the Universal Robots Support Log Reader (SLR) by downloading it from www.universal-robots.com/support.
+45,spec_lookup,What types of messages can be shown on the Log Reader screen?,109,"[draft] Info, Warning, Error"
+46,procedure,How do I view errors over time?,113,[draft] By right-clicking on the Log entry and choosing ‘Error Default Timeline’ or ‘Error Selection Timeline’.
+47,spec_lookup,What is the first step to start the installation process of UR Log Viewer?,107,[draft] Download the UR Log Viewer’s software from Universal Robot’s website.
+48,spec_lookup,What should be done if the robot or parts have been in contact with dangerous chemicals?,127,[draft] Clean them before shipment.
+49,unanswerable,How do I write a URScript routine for pick and place?,,
+50,unanswerable,What is the price of a replacement teach pendant?,,
+51,unanswerable,How do I replace a joint on a FANUC robot?,,
