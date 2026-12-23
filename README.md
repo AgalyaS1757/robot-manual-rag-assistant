@@ -34,5 +34,4 @@ and any wrong citations.
 ## Limitations
 Text-only extraction; one manual; small question set; single grader.
 
-## Run it
-TODO: Colab link or steps
+
